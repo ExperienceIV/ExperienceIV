@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/cyber_banner.png" width="100%" />
+  <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/cyber_banner.png" width="100%" alt="Киберпанк-баннер профиля ExperienceIV" />
 </div>
 
 <br>
@@ -8,9 +8,9 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/СИСТЕМА-ОНЛАЙН_(ПОКА_НЕ_УПАЛА)-00F5FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/РЕЖИМ-КИБЕР_МЕДЛАБ-FF00FF?style=for-the-badge&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/СТАТУС-В_ПОИСКЕ_ХРОМА-8A2BE2?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/СИСТЕМА-ОНЛАЙН_(ПОКА_НЕ_УПАЛА)-00F5FF?style=for-the-badge&labelColor=0D1117" alt="Система онлайн (пока не упала)" />
+<img src="https://img.shields.io/badge/РЕЖИМ-КИБЕР_МЕДЛАБ-FF00FF?style=for-the-badge&labelColor=0D1117" alt="Режим: кибер-медлаб" />
+<img src="https://img.shields.io/badge/СТАТУС-В_ПОИСКЕ_ХРОМА-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="Статус: в поиске хрома" />
 
 </div>
 
@@ -48,7 +48,7 @@
 
 ## ◤ ТЕХНОЛОГИЧЕСКАЯ МАТРИЦА ◢
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,django,postgres,docker,linux,git,github,html,css,cpp,rust,vscode&theme=dark&perline=7" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,django,postgres,docker,linux,git,github,html,css,cpp,rust,vscode&theme=dark&perline=7" alt="Python, PyTorch, FastAPI, Django, PostgreSQL, Docker, Linux, Git, GitHub, HTML, CSS, C++, Rust и VS Code" />
 
 <sub>Иконки не врут. Почти. Остальное гуглится за 30 секунд.</sub>
 
@@ -140,7 +140,7 @@ Educational Telegram bot for tick-borne encephalitis prevention and public healt
 
 ## ◤ СВЯЗЬ ◢
 
-<img src="https://komarev.com/ghpvc/?username=ExperienceIV&color=00F7FF&style=for-the-badge&label=ПОСЕТИТЕЛИ+ЛАБЫ" />
+<img src="https://komarev.com/ghpvc/?username=ExperienceIV&color=00F7FF&style=for-the-badge&label=ПОСЕТИТЕЛИ+ЛАБЫ" alt="Счётчик посетителей профиля" />
 
 <br><br>
 
