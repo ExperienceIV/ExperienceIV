@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (01.12.2026):** Я не опоздал с дедлайном, я его расширил.
+> 💬 **Оправдание дня (03.12.2026):** git blame указывает на меня из прошлого, а он всегда был идиотом.
 <!--EXCUSE:END-->
 
 </div>
