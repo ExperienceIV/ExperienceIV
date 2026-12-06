@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (05.12.2026):** Сначала кофе, потом принципы SOLID.
+> 💬 **Оправдание дня (06.12.2026):** Это не баг, это недокументированная фича.
 <!--EXCUSE:END-->
 
 </div>
