@@ -110,6 +110,17 @@ Educational Telegram bot for tick-borne encephalitis prevention and public healt
 
 </td>
 </tr>
+<tr>
+<td colspan="2">
+
+### Радар смены / Shift Radar
+
+Local support-ticket dispatch prototype with rule-based prioritization, workload-aware assignment and SQLite event history. The demo runs without an external LLM or API key.
+
+[Open Shift Radar — source code and demo instructions](https://github.com/ExperienceIV/Navicon_AI_Fest_Case1)
+
+</td>
+</tr>
 </table>
 
 ---
