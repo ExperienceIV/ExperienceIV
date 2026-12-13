@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (12.12.2026):** Код ревьюил я сам, я не заметил ошибок. Подозрительно.
+> 💬 **Оправдание дня (13.12.2026):** Кэш. Всегда виноват кэш.
 <!--EXCUSE:END-->
 
 </div>
