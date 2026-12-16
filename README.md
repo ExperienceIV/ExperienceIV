@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (14.12.2026):** Было 3 ночи, мне тогда казалось, что это гениально.
+> 💬 **Оправдание дня (16.12.2026):** Это не костыль, это бионический протез для кода.
 <!--EXCUSE:END-->
 
 </div>
