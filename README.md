@@ -136,7 +136,7 @@ Local support-ticket dispatch prototype with rule-based prioritization, workload
   <img src="https://img.shields.io/badge/GITHUB-ПОДПИСЧИКИ-FF00FF?style=for-the-badge&labelColor=0D1117" alt="GitHub followers" />
 </a>
 <a href="https://github.com/ExperienceIV/MedReg-AI-Demo">
-  <img src="https://img.shields.io/badge/ПРОЕКТ-ПОСЛЕДНЯЯ_АКТИВНОСТЬ-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="Latest project activity" />
+  <img src="https://img.shields.io/badge/ПРОЕКТ-MedReg--AI--Demo-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="MedReg AI Demo" />
 </a>
 
 <br><br>
