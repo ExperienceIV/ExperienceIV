@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (25.12.2026):** Тесты прошли. Просто не те, которые нужны.
+> 💬 **Оправдание дня (26.12.2026):** Код ревьюил я сам, я не заметил ошибок. Подозрительно.
 <!--EXCUSE:END-->
 
 </div>
