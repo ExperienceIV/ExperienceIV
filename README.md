@@ -37,7 +37,7 @@
 <img src="https://raw.githubusercontent.com/ExperienceIV/ExperienceIV/main/assets/character-sheet.svg" width="100%" alt="Лист персонажа Experience IV" />
 
 <!--EXCUSE:START-->
-> 💬 **Оправдание дня (01.01.2027):** Чумба, это временное решение. Ему уже три месяца.
+> 💬 **Оправдание дня (02.01.2027):** Сначала кофе, потом принципы SOLID.
 <!--EXCUSE:END-->
 
 </div>
